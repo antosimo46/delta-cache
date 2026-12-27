@@ -7,3 +7,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # rev 13 (2026-12-18): extend helpers (check=82ms, ref=1dab)
 # rev 14 (2026-12-21): simplify output (check=86ms, ref=d095)
 # rev 15 (2026-12-24): refine edge case (check=115ms, ref=5376)
+POLL_INTERVAL_MS_17="${POLL_INTERVAL_MS_17:-66}"
