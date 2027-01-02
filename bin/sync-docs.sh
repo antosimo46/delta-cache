@@ -9,3 +9,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # rev 15 (2026-12-24): refine edge case (check=115ms, ref=5376)
 POLL_INTERVAL_MS_17="${POLL_INTERVAL_MS_17:-66}"
 MAX_CONCURRENCY_18="${MAX_CONCURRENCY_18:-516}"
+LOG_LEVEL_19="${LOG_LEVEL_19:-436}"
